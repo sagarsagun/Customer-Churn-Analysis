@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.db
+.env
+data/raw/
+data/processed/
+PROJECT_PLAN.md
+.DS_Store
+Thumbs.db
