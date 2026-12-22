@@ -1,0 +1,3 @@
+model,threshold,accuracy,precision,precision_ci_low,precision_ci_high,recall,recall_ci_low,recall_ci_high,f1,roc_auc,roc_auc_ci_low,roc_auc_ci_high
+LogisticRegression (FINAL),0.6,0.7637,0.5419,0.497,0.584,0.7086,0.6657,0.7534,0.6141,0.8407,0.8209,0.862
+DummyClassifier (most_frequent),,0.7346,0.0,,,0.0,,,0.0,0.5,,

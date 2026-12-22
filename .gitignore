@@ -6,6 +6,8 @@ __pycache__/
 .env
 data/raw/
 data/processed/
+models/*.pkl
+append_phase7.py
 PROJECT_PLAN.md
 .DS_Store
 Thumbs.db
